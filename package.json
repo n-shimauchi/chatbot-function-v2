@@ -1,0 +1,17 @@
+{
+  "name": "chatbot-function",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ChatFunction/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@azure/functions": "^4.0.0",
+    "axios": "^1.16.1",
+    "mssql": "^12.5.2"
+  }
+}
